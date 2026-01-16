@@ -16,7 +16,7 @@ async function sendEmailBrevoTemplate(to, templateId, params) {
         const response = await axios.post("https://api.brevo.com/v3/smtp/email", {
             sender: {
                 name: "BuildMate",
-                email: process.env.USER
+                email: "naoresponda@buildmate.com.br"
             },
             to: [{ email: to }],
             templateId: templateId,
